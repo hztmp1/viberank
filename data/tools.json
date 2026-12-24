@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "tools": [
     {
       "id": "claude-code-agents",
@@ -17,7 +17,7 @@
       "githubRepo": "anthropics/claude-code",
       "twitterQuery": "Claude Code",
       "signals": {
-        "githubStars": 160203,
+        "githubStars": 160293,
         "twitterMentions": 0,
         "producthuntVotes": 0
       },
@@ -39,7 +39,7 @@
       "githubRepo": "anthropics/claude-code",
       "twitterQuery": "Claude Code",
       "signals": {
-        "githubStars": 160203,
+        "githubStars": 160293,
         "twitterMentions": 0,
         "producthuntVotes": 0
       },
@@ -130,7 +130,7 @@
       "signals": {
         "githubStars": 0,
         "twitterMentions": 0,
-        "producthuntVotes": 596
+        "producthuntVotes": 598
       },
       "rank": 6,
       "score": 10
